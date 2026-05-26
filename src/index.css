@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FBF8F3;
+    color: #384034;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.2s ease-out forwards;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+
+/* Smooth image loading */
+img {
+  transition: opacity 0.3s ease;
+}
+
+.footer-wave {
+  clip-path: polygon(
+    0 8px, 2.5% 1px, 5% 8px, 7.5% 1px, 10% 8px, 12.5% 1px,
+    15% 8px, 17.5% 1px, 20% 8px, 22.5% 1px, 25% 8px, 27.5% 1px,
+    30% 8px, 32.5% 1px, 35% 8px, 37.5% 1px, 40% 8px, 42.5% 1px,
+    45% 8px, 47.5% 1px, 50% 8px, 52.5% 1px, 55% 8px, 57.5% 1px,
+    60% 8px, 62.5% 1px, 65% 8px, 67.5% 1px, 70% 8px, 72.5% 1px,
+    75% 8px, 77.5% 1px, 80% 8px, 82.5% 1px, 85% 8px, 87.5% 1px,
+    90% 8px, 92.5% 1px, 95% 8px, 97.5% 1px, 100% 8px,
+    100% 100%, 0 100%
+  );
+}
+
+.paper-shadow {
+  box-shadow: 0 14px 36px rgba(74, 62, 49, 0.12), 0 2px 8px rgba(74, 62, 49, 0.08);
+}
+
+/* Hide scrollbar in Webkit while keeping scroll */
+.overflow-y-auto::-webkit-scrollbar {
+  width: 4px;
+}
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: #E8DED2;
+  border-radius: 4px;
+}

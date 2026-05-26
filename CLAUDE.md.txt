@@ -1,0 +1,28 @@
+# Loopi Project Guidelines
+
+This is a React + TypeScript + Vite portfolio project for a handmade crochet accessories e-commerce website.
+
+## Design Direction
+- Soft handmade boutique aesthetic
+- Warm cream background
+- Sage green and blush pink accents
+- Rounded cards, spacious layout, delicate typography
+- Avoid generic SaaS or corporate styles
+- Avoid overly childish visuals
+
+## Code Style
+- Use TypeScript
+- Use Tailwind CSS
+- Create reusable components
+- Keep mock data separate from components
+- Ensure responsive design
+- Prioritize visual polish and portfolio presentation
+
+## Pages
+- Home
+- Shop
+- Product Detail
+- Cart Drawer or Cart Page
+
+## Important
+This is a front-end prototype only. Do not add backend, authentication, payment, or database unless requested.
